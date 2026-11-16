@@ -28,3 +28,11 @@ worden?
 **Sprint 1**
 16 November 2026
 Ontwerp, realiseer en publiceer je digital garden.
+
+- A brief history & Ethos of the digital garden notities:
+Verbindingen zijn belangrijker dan datums. Je organiseert notities op onderwerp, niet alleen op wanneer ze geschreven zijn.
+- Je blijft eraan werken. Een tekst mag later veranderen.
+- Het hoeft niet perfect. Je deelt wat je leert, maar geeft duidelijk aan wanneer iets nog een eerste idee is.
+- Het is persoonlijk. De vorm en inhoud passen bij jouw interesses.
+- Je gebruikt verschillende soorten materiaal. Bijvoorbeeld tekst, tekeningen, video’s en audio.
+- Je houdt zelf controle. Je kennis staat bij voorkeur op een eigen plek, niet alleen op sociale media.
