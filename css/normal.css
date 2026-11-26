@@ -3,23 +3,134 @@
 **************************/
 
 @font-face {
-  font-family: "Comic Relief";
-  src: url(../fonts/ComicRelief-Regular.woff2);
-  font-weight: 400;
+  font-family: "Anak-manja";
+  src: url(../fonts/cs-quidle-mix-font/CS-Quidle-Mix-One_demo-BF6b00120f3c2f0.otf);
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "helvetica";
+  src: url(../fonts/helvetica-255/Helvetica.ttf);
+  font-weight: normal;
   font-style: normal;
 }
 
 /**************************
 * MARK: Custom properties
 **************************/
+/* Base & Desktop Layout */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #1e293b;
+  color: #ffffff;
+  position: relative;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #f8fafc;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+.cta-btn {
+  background-color: #0284c7;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+/* Hide checkbox and hamburger icon on desktop */
+.menu-checkbox,
+.menu-icon {
+  display: none;
+}
+.titel {
+  text-align: center;
+  font-size: 100px;
+  font-family: "Anak-manja", system-ui;
+}
+.naam {
+  text-align: center;
+  font-size: 75px;
+  font-family: "Anak-manja", system-ui;
+}
 
 html {
   color-scheme: light dark;
+
+  --background: light-dark(#fedd8c, #fdac36);
+  --color: White;
+
+  --background-button: light-dark(Crimson, Maroon);
+  --color-button: White;
 }
+
+:root {
+  --rood: crimson;
+  --oranje: darkorange;
+  --geel: gold;
+  --blauw: dodgerblue;
+}
+
+/* 1. linear-gradient */
+[aria-label="linear-gradient"] {
+  background-image: linear-gradient(in oklch, var(--blauw), var(--geel));
+}
+
+/* De toggles */
+html:has([value="light-theme"]:checked) {
+  color-scheme: light;
+}
+
+html:has([value="dark-theme"]:checked) {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--color);
+}
+
+/* de elementen */
 
 /**************************
 * MARK: Algemene Styling
 **************************/
+p {
+  font-family: "helvetica", system-ui;
+  text-align: center;
+}
+
+h2 {
+  text-align: center;
+  font-family: "helvetica", system-ui;
+}
 
 *,
 *::after,
@@ -31,30 +142,19 @@ img {
   max-width: 100%;
 }
 
-body {
-  font-family: "Comic Relief", system-ui;
-}
-
 /**************************
 * MARK: Header
 **************************/
 
-header {
-}
-
 /**************************
 * MARK: Footer
 **************************/
-
 footer {
+  text-align: center;
 }
-
 /**************************
 * MARK: Main
 **************************/
-
-main {
-}
 
 /**************************
 * MARK: Section ...
