@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 595.28 841.89">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #00aeef;
+        stroke: #231f20;
+      }
+
+      .st0, .st1 {
+        stroke-miterlimit: 10;
+      }
+
+      .st1 {
+        fill: #231f20;
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+        font-size: 34px;
+        stroke: #fff;
+      }
+    </style>
+  </defs>
+  <rect class="st0" x="257.67" y="289.07" width="79.66" height="252.54"/>
+  <text class="st1" transform="translate(286.93 294.65) rotate(90)"><tspan x="0" y="0">Favoriete albums</tspan></text>
+</svg>

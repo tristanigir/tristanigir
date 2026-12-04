@@ -9,7 +9,6 @@
     <title>Digital garden van Tristan Igir</title>
     <link rel="stylesheet" href="./css/normal.css" />
 
-    <!-- Voeg jouw eigen domein toe in data-page -->
     <script
       data-page="https://example.com"
       src="./scripts/main.js"
@@ -17,54 +16,101 @@
     ></script>
   </head>
   <body>
-    <form>
-      <label>
-        <input type="radio" name="theme" value="auto-theme" checked /> AUTO
-      </label>
-      <label>
-        <input type="radio" name="theme" value="light-theme" /> DAG
-      </label>
-      <label>
-        <input type="radio" name="theme" value="dark-theme" /> NACHT
-      </label>
-    </form>
-
     <header>
-      <h1 class="titel">DIGITALE PLATENBAK</h1>
-      <h2 class="naam">TRISTAN IGIR</h2>
+      <form>
+        <label for="system-mode">
+          <input
+            type="radio"
+            id="system-mode"
+            name="color-theme"
+            value="auto"
+            checked
+          />
+          auto
+        </label>
+        <label for="light-mode">
+          <input
+            type="radio"
+            id="light-mode"
+            name="color-theme"
+            value="light"
+          />
+          Licht
+        </label>
+        <label for="dark-mode">
+          <input type="radio" id="dark-mode" name="color-theme" value="dark" />
+          Donker
+        </label>
+      </form>
+      <hgroup>
+        <h1>DIGITALE PLATENBAK VAN TRISTAN</h1>
+        <p></p>
+      </hgroup>
     </header>
 
     <main>
-      <ul>
-	    <li aria-label="linear-gradient" piste="blauw"></li>
-	    <li aria-label="radial-gradient" piste="blauw"></li>
-	    <li aria-label="conic-gradient" piste="blauw"></li>
-			
-			<li aria-label="schuine-gradient" piste="blauw"></li>
-			<li aria-label="harde-lijn" piste="blauw"></li>
-			
-			<li aria-label="meer-kleuren" piste="blauw"></li>
-	
-			<li aria-label="herhalend-patroon" piste="blauw"></li>
-			
-			<li aria-label="background-size" piste="blauw"></li>
-			<li aria-label="background-position" piste="blauw"></li>
-			<li aria-label="background-repeat" piste="blauw"></li>
-			
-			<li aria-label="twee-gradients" piste="rood"></li>
-			<li aria-label="alles-dubbel" piste="rood"></li>
-	  </ul>
-      <article>
-        <h2>Wie ben ik?</h2>
-        <p>Ik ben Tristan en ben negentien jaar oud. Ik woon in Purmerend.</p>
-      <article>
-        <h2>Opleiding</h2>
-      
-
-        <p>Werk</p>
-      </article>
+      <section>
+        <ul>
+          <li>
+            <img src="images/Frame 1.svg" alt="Who am i albumhoes" />
+          </li>
+          <li>
+            <img src="images/Frame 4.svg" alt="spotify" />
+          </li>
+          <li>
+            <img src="images/afbeelding4.svg" alt="Favoriete albums" />
+          </li>
+          <li>
+            <img src="images/afbeelding1 tristan 1.svg" alt="werk en hobbies" />
+          </li>
+          <li>
+            <img src="images/Frame 5.svg" alt="alkan" />
+          </li>
+          <li>
+            <img src="images/afbeeldin7.svg" alt="neem contact" />
+          </li>
+        </ul>
+      </section>
     </main>
 
-    <footer>Tristan Igir 2026</footer>
+    <footer>
+      <form>
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+
+          <label>
+            Naam
+            <input type="text" name="naam" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="mail" required />
+          </label>
+
+          <label>
+            Berichtje
+            <textarea name="bericht" required></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Even checken</legend>
+
+          <label>
+            <input type="checkbox" name="akkoord" required />
+            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
+            maar wil voor welke prijs dan ook, voor altijd.
+          </label>
+
+          <label>
+            <input type="checkbox" name="gelezen" checked required />
+            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+          </label>
+        </fieldset>
+
+        <button type="submit">Versturen</button>
+      </form>
+    </footer>
   </body>
 </html>
