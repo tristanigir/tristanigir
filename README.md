@@ -271,7 +271,9 @@ Styleguide
 ## **Vrijdag 20 November 2026**
 
 ## **Maandag 23 November 2026**
+
 Bi weekly gedaan over internet en hoe het in elkaar zit
+
 ## **Dinsdag 24 November 2026**
 
 .
@@ -291,16 +293,17 @@ Een grid biedt ruimte om te spelen (vrijheid), maar tegelijkertijd ook eenheid e
 Welk principe neem je mee in een laatste iteratie van je eigen Garden?
 
 ## **Donderdag 26 November 2026**
+
 Omdat mijn project net te ambitieus is, ga ik wat kleiner beginnen door alleen eerst een platenbak te maken met albums erin
 
-
 ## **Vrijdag 27 November 2026**
-**Oriënteren en begrijpen**
--
-**begrijp je waar de opdracht over gaat? 
-Begrijp je waarom de docenten deze opdracht geven? En begrijp je de (technische) mogelijkheden en beperkingen van deze opdracht?**
-- Ja ik moet een digital garden maken
 
+## **Oriënteren en begrijpen**
+
+**begrijp je waar de opdracht over gaat?
+Begrijp je waarom de docenten deze opdracht geven? En begrijp je de (technische) mogelijkheden en beperkingen van deze opdracht?**
+
+- Ja ik moet een digital garden maken
 
 **Waarom geven de docenten deze opdracht?**
 
@@ -328,7 +331,7 @@ Kale HTML is lelijk. Met CSS kan je het mooi maken. En dat kan op alle mogelijke
 Wat als ik hier nu eens 1000 invul?
 We zijn eigenijk best vaak voorzichtig. Onze ontwerpen zijn dus ook vaak nogal subtiel. Dan denken we een zeer expressief ding gemaakt te hebben, maar het valt niemand echt op. Probeer dus ook eens 1000 in te vullen, in plaats van 1.1. Dingen worden dan niet alleen enorm onsubtiel, maar er gebeuren ook dingen die je niet van tevoren kunt bedenken. Ook dat hoort natuurlijk bij verbeelden en conceptualiseren.
 Prototypen en uitwerken
-Ook deze competentie doe je de hele tijd. Je werkt de hele tijd dingen uit. Soms om een concept beter te begrijpen, soms om iets te maken wat je kunt testen, soms om iets af te maken. 
+Ook deze competentie doe je de hele tijd. Je werkt de hele tijd dingen uit. Soms om een concept beter te begrijpen, soms om iets te maken wat je kunt testen, soms om iets af te maken.
 
 Vragen en termen
 Begrijpen bezoekers de site?
@@ -340,12 +343,12 @@ Vaak verzinnen we dingen die niet kunnen, of die heel moeilijk te maken zijn. Da
 Oooooh, kan dit óók?!
 Tijdens het maken kom je vaak ook op hele nieuwe ideeën. Door een CSS techniek te gebruiken kom je er achter hoe die werkt, en kom je er achter dat je er nog veel meer mee kunt doen. Je leert dit soort technieken veel beter door ze echt toe te passen, dan zit het meteen in je vingers.
 Evalueren
-Je bent natuurlijk altijd, tijdens het hele ontwerpproces, aan het evalueren, niet alleen als iets bijna af is. Je vraagt je de hele tijd af of een schets wel mooi is, of een idee wel goed is, of je bezoekers iets wel begrijpen, of je idee nog wel aan de opdracht voldoet, etc. Maar door regelmatig *bewust* te reflecteren wordt het een onderdeel van je ontwerpproces, en word je je ook veel bewuster van alles.
+Je bent natuurlijk altijd, tijdens het hele ontwerpproces, aan het evalueren, niet alleen als iets bijna af is. Je vraagt je de hele tijd af of een schets wel mooi is, of een idee wel goed is, of je bezoekers iets wel begrijpen, of je idee nog wel aan de opdracht voldoet, etc. Maar door regelmatig _bewust_ te reflecteren wordt het een onderdeel van je ontwerpproces, en word je je ook veel bewuster van alles.
 
 Reflecteren met the riddle:
 Een goede manier om bewuster te reflecteren is door je telkens deze vier vragen te stellen: (1) wat wilde ik weten? (2) wat deed ik om er achter te komen? (3) wat was het resultaat? (4) wat weet ik nu (niet)?
 Wat wil(de) ik weten/bereiken?
-Deze vraag kan je je na elke activiteit even stellen. Waarom ging ik dit ook al weer doen? Wat wilde ik bereiken? Of wat ging ik ook al weer onderzoeken? En waarom wilde ik dit ook al weer weten? 
+Deze vraag kan je je na elke activiteit even stellen. Waarom ging ik dit ook al weer doen? Wat wilde ik bereiken? Of wat ging ik ook al weer onderzoeken? En waarom wilde ik dit ook al weer weten?
 Wat heb ik gedaan?
 Tijdens je creatieve proces, of tijdens je creatieve onderzoek doe je dingen. Je doet dingen als code typen, schetsen maken, bronnen bestuderen, etc. Het is goed om achteraf altijd even bewust terug te kijken naar wat je allemaal gedaan hebt. Je kan je dan afvragen wat goed werkte, en wat minder goed, en dan kijken of je daar goede redenen voor kunt verzinnen.
 Wat was het resultaat?
@@ -369,31 +372,44 @@ Overtreed je de wet niet? Bijvoorbeeld door afbeeldingen van iemand anders te ge
 Zie ik mezelf nog wel terug in wat ik doe?
 Kijk regelmatig kritisch naar wat je aan het doen bent en vraag je dan af of dit wel is wat je wil maken, en wat je wil leren.
 
-Sprint 2 - Compliance
--
+## Sprint 2 - Compliance
+
 **Checkout**
 **Wat zijn HTML landmark role elements?**
+
 - HTML Landmark role elements zijn semantische HTML elementen die de hoofdstructuur en belangrijkste secties van een webpagina aanduiden: bijv, <nav> <footer> <form>
 
 **Wat zijn heading elementen en hoe horen deze 'genest' te worden?**
+
 - Heading elementen (<h1> tot en met <h6>) zijn html tags die koppen en subkoppen definiëren en zo een hiërarchie aanbrengen in de tekst.
 
 **Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.**
 Ik accepteer cookies om te hopen dat ik een cookie in het echte leven krijg voor mijn huis.
 
-**2 December**
--
+## **2 December**
+
 Vandaag hebben we geleerd over hoe we een wireflow moeten maken en ik had samen met Nour en Erdem booking.com onderzocht.
 
 Ook hadden wij geleerd over mensen met beperkingen (visueel, motorisch, cognitief en auditief.) die het web ervaren en hadden de screenreader gebruikt bij de ns site.
 
 **Wat is een wireflow en wat heb je er aan?**
+
 - een mix tussen een wireframe en een flowchart, het combineert de visuele opbouw van schermen met de stappen die de gebruiker zet
 
 **Wat zijn dark UX patterns? Geef drie voorbeelden...**
+
 - 1. Confirmshaming
 - 2. Roach motel
 - 3. Sneak into basket
 
 **Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component?**
-- Een balans tussen wettelijke naleving (zoals AVG/GDPR en de EU Digital Services ACt) en een eerlijke, duidelijke gebruikerservaring zonder darkpatterns 
+
+- Een balans tussen wettelijke naleving (zoals AVG/GDPR en de EU Digital Services ACt) en een eerlijke, duidelijke gebruikerservaring zonder darkpatterns
+
+## 11 dec 2026
+
+https://codefronts.com/components/css-play-pause-buttons/vinyl-record/
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/font-display
+
+aangepast naar Digitale platencollectie van tristan, omdat je alleen platen ziet
