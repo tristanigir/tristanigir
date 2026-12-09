@@ -4,7 +4,7 @@
 
 Vandaag heb ik GitHub ingesteld om onze vscodium te koppelen met elkaar. Eerst moest ik andermans repository onder mijn eigen account zetten op Github. Vanuit dat had ik een eigen naam gegeven en dat is tristanigir. Ik heb die naam ook gebruikt voor mijn domein naam. Ik heb die naam gekozen, omdat ik het minimalistisch wil houden over mezelf. Uiteindelijk heb ik VSCodium gedownload en een kleine begin gemaakt:
 
-![alt text](<Schermafbeelding 2026-11-09 152018.png>)
+![alt text](Schermafbeelding 2026-11-09 152018.png>)
 ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓
 
 ![alt text](<Schermafbeelding 2026-11-26 004506.png>)
@@ -413,3 +413,28 @@ https://codefronts.com/components/css-play-pause-buttons/vinyl-record/
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/font-display
 
 aangepast naar Digitale platencollectie van tristan, omdat je alleen platen ziet
+
+https://blog.logrocket.com/5-ways-implement-striped-background-css-only/
+
+Feedback
+<p> moet een h2 zijn Feedback van steije
+Feedback van mr nour, alt tekst aanpassen zodat de toegankelijkheid meer toegankelijk word, en de platenspeler toegankelijk kunnen maken
+
+vandaag hebben we de biweekly gedaan over vrijheid van informatie
+
+Ook hadden wij de accesibility geleerd voor mensen met een beperking. 
+
+daarna hadden we getest voor wgac. 
+
+Waar staat WGAC en A11y
+WCAG staat voor Web Content Accessibility Guidelines (de internationale richtlijnen voor digitale toegankelijkheid) en A11y is de afkorting voor Accessibility, waarbij 11 staat voor het aantal letters tussen de 'a' en de 'y'.
+
+• Wat vind je lastiger: alleen een toetsenbord of een screenreader, en waarom?
+Een screenreader is voor de meeste mensen lastiger omdat alle visuele houvast wegvalt en je volledig afhankelijk bent van sneltoetsen en de onderliggende codestructuur. Bij toetsenbordnavigatie kun je tenminste nog op het scherm zien waar de focusring zich bevindt.
+
+• Waar moet je nog mee oefenen?
+Het belangrijkste oefenpunt is het testen met het beeldscherm uitgeschakeld, zodat je echt ervaart hoe complexe componenten zoals formulieren en uitklapmenu's worden voorgelezen.
+• Met welke beperking rekening houden vind je het meest lastig?
+Cognitieve beperkingen (zoals dyslexie, ADHD of autisme) zijn vaak het meest uitdagend, omdat er minder harde, meetbare regels voor zijn dan voor bijvoorbeeld kleurcontrast. Het vraagt om een zeer heldere structuur en eenvoudige taal die voor iedereen werkt.
+• Beperkt het je in wat je kunt ontwerpen, of gebruik je een solide basis voor extra's?
+Toegankelijkheid beperkt je creativiteit niet, maar biedt juist een sterke basis (via progressive enhancement) waar iedereen gebruik van kan maken. Vanuit die solide kern kun je veilig leuke animaties en visuele extra's toevoegen voor bezoekers die dat willen, bijvoorbeeld door rekening te houden met de instelling prefers-reduced-motion.
