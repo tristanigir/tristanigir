@@ -85,7 +85,7 @@ header h1 {
   text-shadow: 0.05em 0.05em 0 var(--wood-dark);
 }
 
-hgroup p {
+hgroup h2 {
   text-align: center;
   color: var(--muted);
 }
