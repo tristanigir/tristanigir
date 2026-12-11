@@ -36,3 +36,7 @@ form.addEventListener('submit', async (e) => {
 });
 
 
+const audio = new Audio();
+audio.src = "images/Arabic Nokia Type Beat.mp3"
+
+

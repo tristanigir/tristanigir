@@ -268,19 +268,41 @@ Ik heb de volgende vragen met Nour gedaan:
 Styleguide
 ![alt text](<Schermafbeelding 2026-11-26 211626.png>)
 
+Korte Evaluatie: Ik geleerd hoe ik een visual design moet doen en een ministyleguide gemaakt. Uiteindelijk heb ik een mobile first schetst gemaakt op basis van mijn visual design.
+
+[text](readme-images/IMG20261210225216.heic)
+
+## **Donderdag 19 November**
+
+**Practicum mooie kleuren en gradient**
+
+- Vandaag ging ik alleen even kijken naar de practicum van woensdag over color gradient, ik heb een beetje geoefent hoe linear-gradiant (een geleidelijke overgang tussen 2 of meer kleuren langs 1 rechte lijn.) en radial gradient (een kleurverloop dat vanuit één middelpunt naar buiten toe uitwaaiert in de vorm van een cirkel bijv.) werkt.
+  Ook had ik geleerd hoe vars (kan gedefinieerde entiteiten die herbruikbare waarden opslaan) werken.
+  Ook heb ik keken naar hoe je het kan animeren, maar uiteindelijk is dat mij niet gelukt, omdat het best lastig was, zelfde met de vlaggen
+
 ## **Vrijdag 20 November 2026**
+
+- **Opdracht 12/13**
+  [text](readme-images/IMG20261210225216.heic)
+
+Heb gekozen voor schets nummer 1 omdat dat het meest interactief eruit zag, (met context: Je kan er doorheen scrollen bij de platenbak)
+![alt text](<readme-images/Schermafbeelding 2026-11-26 153611.png>) ![alt text](<readme-images/Schermafbeelding 2026-11-26 153620.png>)
+Heb tot nu toe alleen een light en dark mode en color gradient toegepast. Ik had nog niet veel tijd omdat ik van idee was veranderd.
+
+**Practicum Grid 101 + Media queries**
+
+-Ik heb geleerd in deze practicum hoe je grids (Een layout systeem in css waarmee je webpaginas en onderdelen opdeeld in rijen en kolommen) kan toepassen in je css. Heb aantekeningen gemaakt tijdens het uitleg en heb er zeker aan wat gehad.
+[text](readme-images/IMG20261210230507.heic)
+[text](readme-images/IMG20261210230513.heic)
 
 ## **Maandag 23 November 2026**
 
 Bi weekly gedaan over internet en hoe het in elkaar zit
 
-## **Dinsdag 24 November 2026**
-
-.
-
 ## **Woensdag 25 November 2026**
 
 Vandaag moesten wij schetsen maken op mobiele formaat en op basis van gestalt principes en ontwerp principes met lay-out & visueel grid. Ik heb met Nour, Steije en Erdem aanpassingen gemaakt voor elkaars ontwerp. Heb veel geleerd
+**Opdracht 19, 20, 21**
 ![alt text](IMG20261125110747.heic)
 ![alt text](IMG20261125105646.heic)
 
@@ -294,9 +316,14 @@ Welk principe neem je mee in een laatste iteratie van je eigen Garden?
 
 ## **Donderdag 26 November 2026**
 
-Omdat mijn project net te ambitieus is, ga ik wat kleiner beginnen door alleen eerst een platenbak te maken met albums erin
+Omdat mijn project net te ambitieus is, ga ik wat kleiner beginnen door alleen eerst een platenbak te maken met albums erin, dus ik ga mijn tweede schets gebruiken om verder aan mijn site te werken
+![ ](<readme-images/Schermafbeelding 2026-12-03 193951.png>)
+Dit is een schets die ik op figma verder had gemaakt
 
 ## **Vrijdag 27 November 2026**
+
+![alt text](<readme-images/Schermafbeelding 2026-12-04 225812.png>)
+Verder aan mijn site gewerkt op vscodium, ik heb gebruikgemaakt van SVG bestadne voor de albumhoezen, ze zitten in een grid, waardoor ze ook hopelijk klikbaar worden naar een andere pagina. Light en dark mode en een contact formulier heb ik erbij toegevoegd.
 
 ## **Oriënteren en begrijpen**
 
@@ -372,7 +399,18 @@ Overtreed je de wet niet? Bijvoorbeeld door afbeeldingen van iemand anders te ge
 Zie ik mezelf nog wel terug in wat ik doe?
 Kijk regelmatig kritisch naar wat je aan het doen bent en vraag je dan af of dit wel is wat je wil maken, en wat je wil leren.
 
+**Zaterdag 30 november**
+![alt text](<readme-images/Schermafbeelding 2026-12-06 220938.png>)
+![alt text](<readme-images/Schermafbeelding 2026-12-07 005005.png>)
+Door middel van youtube videos W3 Schools ging ik meer oefenen met coderen en ging ik verder met mijn site, uiteindelijk ben ik flink verder gekomen, bij de meeste dingen die ik erop heb gezet is via een site waar ik heb geleerd of youtube en dan pas ik het aan mijn eigen kleuren en formaat. Heb alle links op mijn css en html gezet waarbij ik een link/bron had gebruik
+
 ## Sprint 2 - Compliance
+
+## **Maandag 1 December**
+
+**Omgaan met data**
+[text](readme-images/IMG20261130145105.heic)
+Ik had met Steije gekeken naar de Volkskrant, Paradiso, en cpncertpagina van Songhoy blues bekijken van hoe zij hun cookiepopup gebruikmaken.
 
 **Checkout**
 **Wat zijn HTML landmark role elements?**
@@ -391,6 +429,10 @@ Ik accepteer cookies om te hopen dat ik een cookie in het echte leven krijg voor
 Vandaag hebben we geleerd over hoe we een wireflow moeten maken en ik had samen met Nour en Erdem booking.com onderzocht.
 
 Ook hadden wij geleerd over mensen met beperkingen (visueel, motorisch, cognitief en auditief.) die het web ervaren en hadden de screenreader gebruikt bij de ns site.
+
+[text](readme-images/IMG20261202112750.heic)
+[text](readme-images/IMG20261202112750.heic)
+[text](readme-images/IMG20261202112617.heic)
 
 **Wat is een wireflow en wat heb je er aan?**
 
@@ -412,19 +454,20 @@ https://codefronts.com/components/css-play-pause-buttons/vinyl-record/
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/font-display
 
-aangepast naar Digitale platencollectie van tristan, omdat je alleen platen ziet
+aangepast naar Digitale platencollectie van tristan, omdat je alleen platen ziet en er zit geen bak meer dus klinkt niet logisch
 
 https://blog.logrocket.com/5-ways-implement-striped-background-css-only/
 
 Feedback
+
 <p> moet een h2 zijn Feedback van steije
 Feedback van mr nour, alt tekst aanpassen zodat de toegankelijkheid meer toegankelijk word, en de platenspeler toegankelijk kunnen maken
 
 vandaag hebben we de biweekly gedaan over vrijheid van informatie
 
-Ook hadden wij de accesibility geleerd voor mensen met een beperking. 
+Ook hadden wij de accesibility geleerd voor mensen met een beperking.
 
-daarna hadden we getest voor wgac. 
+daarna hadden we getest voor wgac.
 
 Waar staat WGAC en A11y
 WCAG staat voor Web Content Accessibility Guidelines (de internationale richtlijnen voor digitale toegankelijkheid) en A11y is de afkorting voor Accessibility, waarbij 11 staat voor het aantal letters tussen de 'a' en de 'y'.

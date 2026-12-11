@@ -33,6 +33,10 @@ html {
   --tomato: light-dark(#cf4a2c, #ef6a4c);
   --on-mustard: #2b1d14;
   --shadow: 0 1rem 2rem rgb(40 20 5 / 25%);
+
+  @media (prefers-reduced-motion: reduce) {
+    scroll-behavior: smooth;
+  }
 }
 
 html:has([value="light"]:checked) {
@@ -137,7 +141,7 @@ header input[type="radio"] {
   cursor: pointer;
 }
 
-/* Platenkast */
+/* Platenkast, SO Emily, ze heeft mij geholpen met de popup maken*/
 
 [popover] {
   /* je reset (* { margin: 0 }) haalt de standaard centrering weg, dit zet 'm terug */
@@ -621,7 +625,7 @@ footer input[type="checkbox"] {
   accent-color: var(--tomato);
 }
 
-/* Knop */
+/* Knop https://youtu.be/EcnqLgCEGKU Video gebruikt om een interactieve knop 3d achtige te maken, uiteindelijk met mijn eigen kleuren en toepassingen gezet */
 footer button {
   width: 100%;
   padding: 0.9rem 1.5rem;
